@@ -25,12 +25,12 @@ Keep the proposal details and decision rationale when moving a plan between stat
 ## Plan status progression
 
 - For Consideration
-    ![Status](https://img.shields.io/badge/Status-For_Consideration-E5C100)
+    ![For Consideration](https://img.shields.io/badge/For_Consideration-E5C100)
 - Approved:
-    ![Status](https://img.shields.io/badge/Status-Approved-2DA44E)
+    ![Approved](https://img.shields.io/badge/-Approved-2DA44E)
 - Denied:
-    ![Status](https://img.shields.io/badge/Status-Denied-D73A49)
+    ![Denied](https://img.shields.io/badge/-Denied-D73A49)
 - In Development
-    ![In Development](https://img.shields.io/badge/Status-In_Development-F0883E)
+    ![In Development](https://img.shields.io/badge/-In_Development-F0883E)
 - Completed:
-    ![Completed](https://img.shields.io/badge/Status-Completed-0969DA)
+    ![Completed](https://img.shields.io/badge/-Completed-0969DA)

@@ -35,7 +35,7 @@ Ideas, features, technical approaches, and improvements awaiting evaluation.
 - Sale instances
 
 ### Status
-![Status](https://img.shields.io/badge/Status-For_Consideration-E5C100)
+> ![For Consideration](https://img.shields.io/badge/For_Consideration-E5C100)
 
 ---
 
