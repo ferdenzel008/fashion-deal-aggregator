@@ -21,3 +21,16 @@ flowchart TD
 5. When approved work is implemented, mark it completed in the approved plans document.
 
 Keep the proposal details and decision rationale when moving a plan between statuses.
+
+## Plan status progression
+
+- For Consideration
+    ![Status](https://img.shields.io/badge/Status-For_Consideration-E5C100)
+- Approved:
+    ![Status](https://img.shields.io/badge/Status-Approved-2DA44E)
+- Denied:
+    ![Status](https://img.shields.io/badge/Status-Denied-D73A49)
+- In Development
+    ![In Development](https://img.shields.io/badge/Status-In_Development-F0883E)
+- Completed:
+    ![Completed](https://img.shields.io/badge/Status-Completed-0969DA)

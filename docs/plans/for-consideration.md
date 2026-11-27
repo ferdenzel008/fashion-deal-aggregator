@@ -35,7 +35,7 @@ Ideas, features, technical approaches, and improvements awaiting evaluation.
 - Sale instances
 
 ### Status
-For consideration/planning phase
+![Status](https://img.shields.io/badge/Status-For_Consideration-E5C100)
 
 ---
 
