@@ -13,11 +13,18 @@ Ideas, features, technical approaches, and improvements awaiting evaluation.
 ### Description
 - Number of sources:
 - Which fashion brands: 
-    - H&M
-    - Mango
-    - Bershka
-    - Zara
-    - Charles & Keith
+    - H&M: paginated json object available (???) need to check how each page is requested
+    - Mango: Javascripts rendered more challenging than C&K?
+    - Bershka: Sale items cant be found on website (?????)
+    - Zara: Can request products in special prizes using requests library and get json object (v1 parameter needs more checking if it changes over time)
+    - Charles & Keith: Java-rendered (scrolling down shoes each products that are on sale in the link https://www.charleskeith.com/ph/sale)
+
+- Preliminary Check:
+    - H&M: Good only paginated one
+    - Mango: Good although complex but has more items
+    - Bershka: Denied
+    - Zara: Good request is available
+    - C&K: Java rendered but has small item pool still worth considering
 
 
 ### Expected Benefits
